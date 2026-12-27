@@ -1,0 +1,8 @@
+Aura AI Personal Assistant - Document Test
+
+This is a test document for Aura AI.
+
+Aura will eventually support document understanding,
+document-based question answering, and retrieval augmented generation.
+
+Our goal is to build a professional AI personal assistant.
